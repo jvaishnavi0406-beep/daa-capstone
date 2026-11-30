@@ -67,7 +67,7 @@ pip install matplotlib
 ### Running the Planner
 1. Clone this repository:
    ```bash
-   git clone https://github.com/Kartikey-srivastava/daa-capstone.git
+   git clone https://github.com/vaishnavi-jha/daa-capstone.git
    cd daa-capstone
    ```
 2. Run the main CLI:
