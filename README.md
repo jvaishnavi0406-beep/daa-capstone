@@ -3,7 +3,7 @@
 **Programme:** B.Tech CSE & Specializations  
 **University:** K.R. Mangalam University  
 
-[![GitHub Pages](https://img.shields.io/badge/Web%20Report-Live%20Demo-blue?style=flat&logo=github)](https://kartikey-srivastava.github.io/daa-capstone/)
+[![GitHub Pages](https://img.shields.io/badge/Web%20Report-Live%20Demo-blue?style=flat&logo=github)](https://vaishnavi-jha.github.io/daa-capstone/)
 [![Language](https://img.shields.io/badge/Python-3.9%2B-brightgreen?style=flat&logo=python)](https://www.python.org/)
 
 ---
@@ -17,7 +17,7 @@
 
 🌐 **Live Interactive Report & Visualization:**  
 Explore the full interactive report, performance charts, and Viva Q&A at:  
-👉 **[https://kartikey-srivastava.github.io/daa-capstone/](https://kartikey-srivastava.github.io/daa-capstone/)** (or open `index.html` locally).
+👉 **[https://vaishnavi-jha.github.io/daa-capstone/](https://vaishnavi-jha.github.io/daa-capstone/)** (or open `index.html` locally).
 
 ---
 
@@ -129,5 +129,5 @@ python benchmark.py
 ---
 
 ## 👤 Author
-- **Kartikey Srivastava** — B.Tech CSE, K.R. Mangalam University
-- Repository: [github.com/Kartikey-srivastava/daa-capstone](https://github.com/Kartikey-srivastava/daa-capstone)
+- **Vaishnavi Jha** — B.Tech CSE, K.R. Mangalam University
+- Repository: [github.com/Vaishnavi-Jha/daa-capstone](https://github.com/Vaishnavi-Jha/daa-capstone)
